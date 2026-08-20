@@ -1,0 +1,7 @@
+server/node_modules/
+.env
+.env.*
+!.env.example
+server/aira.db
+server/aira.db-shm
+server/aira.db-wal
